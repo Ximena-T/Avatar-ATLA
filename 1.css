@@ -1,0 +1,206 @@
+ @font-face {
+  font-family: 'Libertinus Mono';
+  src: url('font/LibertinusMono-Regular.ttf') format('ttf');
+  font-style: normal;
+  font-weight: normal;
+ }
+
+ body{
+  text-align: center;
+ }
+
+ html{
+  font-family:"Libertinus Mono", monospace;
+ }
+
+table{
+  width: 100%;
+}
+
+
+
+
+/*contenedor del menu*/
+.contenedor{
+display: flex;
+}
+
+
+/*oculta el checkbox*/
+.menu-toggle{
+  position: absolute;
+  opacity: 0;
+  z-index: 1200;
+  width: 30px;
+  height: 30px;
+}
+
+/*icono del menu*/
+.menu-icon{
+  font-size: 20px;
+  position: fixed;
+  top:100px;
+  left: 20px;
+  cursor: pointer;
+  z-index: 1100;
+}
+
+.menu{
+  position: fixed;
+  top: 100px;
+  left: -300px;
+  width: 220px;
+  padding: 10px;
+  z-index: 1000;
+  text-align: left;
+  overflow-y: auto;
+}
+
+/* Mostrar menú cuando el checkbox está activo */
+.menu-toggle:checked ~ .menu {
+  left: 0;
+}
+
+/* Botón para cerrar el menú */
+.cerrar-icono {
+  font-size: 24px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+}
+
+.menu ul{
+  list-style: none;
+  padding: 0px;
+}
+
+.menu a {
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    color: blueviolet;
+    transition: all 0.3s ease;
+    font-size: 20px;
+}
+
+/* efecto al pasar el mouse */
+.menu a:hover {
+    background: rgba(0,0,0,0.1);
+    padding-left: 20px; /* se desliza */
+    border-left: 4px solid violet;
+    border-radius: 5px;
+}
+
+h1,h2,h3{
+  color:#240046;
+}
+
+main{
+  flex: 1;
+}
+
+iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+}
+
+ body.principal{ /*el del index*/
+  margin: 0;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)),
+    url("imag/fondo2.jpg");
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-attachment: fixed ;/*la imagen de fondo permanece fija*/
+  background-position: center;
+
+}
+
+body{ /*para colocar el fondo transparente y que no se repita la imagen en el index y otra en el contenedor*/
+  background: transparent;
+}
+
+header{
+  display: flex;
+  align-items: center;
+  gap: 15px; /*espacio entre el logo y el titulo*/
+  padding: 30px;
+}
+
+.logo{
+  width: 70px;
+  height: 70px;
+  align-items: center;
+}
+
+p,i,b{
+  font-size:18px;
+  margin: 0 auto;
+  padding: 0 20px;
+  line-height:1.6;
+  max-width: 900px;
+  color: #240046;
+}
+
+b{
+  font-size: 20px;
+}
+
+img{
+  width:200px;
+  height:auto;
+  box-shadow: 2px 2px 4px ;
+}
+
+img.naciones{
+  width:400px;
+  height:auto;
+  box-shadow: 2px 2px 4px ;
+}
+
+video{
+  width: 560px;
+  height: 315px;
+  box-shadow: 2px 2px 4px;
+}
+
+.galeria{
+  box-shadow: 2px 2px 4px;
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* recorta bien la imagen */
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria-contenedor{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.pie{
+  font-size: 20px;
+  margin: 20px;
+}
+
+/*diseño web responsivo*/ 
+@media (max-width: 650px){
+  th{
+    display: none;
+  }
+
+  td{
+    display: block;
+  }
+
+  td::after{
+    content: attr(data-cell);
+  }
+}

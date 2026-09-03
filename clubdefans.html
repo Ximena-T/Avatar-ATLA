@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Fans🥰</title>
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <center><h2>Club de Fans🥰</h2></center>
+    <form action="." oninput="range_control_value.value = range_control.valueAsNumber">
+        <p>
+        Por favor complete sus datos para unirse a nuestro club de fans:
+        <br />
+        Nombre: <input type="text" name="nombre_control" autofocus required />
+        <br />
+        Apellido: <input type="text" name="apellido_control" autofocus required />
+        <br />
+        Nombre de Usuario: <input type="text" name="usuario_control" autofocus required />
+        <br />
+        Contraseña: <input type="password" name="pass_control" autofocus required />
+        <br />
+        Correo Electrónico: <input type="email" name="email_control" required />
+        <br />
+        Fecha en la que realizas este formulario: <input type="date" name="fecha_control" />
+        <br />
+        <p>
+        <label for="mes">
+            <span>Personaje Favorito:</span>
+        </label>
+        <select id="mes" name="mes">
+            <option value="Aang">Aang</option>
+            <option value="Katara">Katara</option>
+            <option value="Sokka">Sokka</option>
+            <option value="Toph">Toph</option>
+            <option value="Zuko">Zuko</option>
+            <option value="Appa">Appa</option>
+            <option value="Momo">Momo</option>
+            <option value="Azula">Azula</option>
+            <option value="Iroh">Iroh</option>
+            <option value="Ozai">Ozai</option>
+            <option value="Kyoshi">Kyoshi</option>
+            <option value="Roku">Roku</option>
+        </select>
+        </p>
+        <br />
+        <p>
+        Número favorito (min 0, max 100): <input type="number" name="numero_control" min="0" max="100" value="0" />
+        <br />
+        Teléfono: <input type="tel" name="tel_control" />
+        <br />
+        Color Favorito: <input type="color" name="color_control" />
+        <br />
+        <fieldset>
+            <p>
+            <legend>¿Viste Avatar: La Leyenda de Aang?</legend>
+            <ul>
+            <li>
+            <label for="titulo_1">
+                <p>
+                <input type="radio" id="titulo_1" name="title" value="K" />
+                Si
+            </label>
+            </li>
+            <li>
+            <label for="titulo_2">
+                <p>
+                <input type="radio" id="titulo_2" name="title" value="Q" />
+                Continúo viéndolo
+            </label>
+            </li>
+            <li>
+            <label for="titulo_3">
+                <p>
+                <input type="radio" id="titulo_3" name="title" value="J" />
+                No
+            </label>
+            </li>
+            </ul>
+        </fieldset>
+        <section>
+            <h2>Información para colaborar con nuestra Web</h2>
+            <p>
+            <label for="card">
+            <span>Tipo de tarjeta:</span>
+            </label>
+            <select id="card" name="usercard">
+                <option value="visa">Visa</option>
+                <option value="mc">Mastercard</option>
+                <option value="amex">American Express</option>
+            </select>
+            </p>
+            <p>
+            <label for="number">
+            <span>Número de tarjeta:</span>
+            <strong><abbr title="required">*</abbr></strong>
+            </label>
+            <input type="tel" id="number" name="cardnumber" />
+            </p>
+            <p>
+            <label for="date">
+            <span>Fecha de vencimiento:</span>
+            </label>
+            <input type="date" id="date" name="expiration" />
+            </p>
+        </section>
+        <p>
+        <input type="submit" value="Enviar!" />
+        </p>
+    </form>
+</body>
+</html>
